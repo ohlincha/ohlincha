@@ -19,4 +19,7 @@ in a research lab.
 
 Issues and pull requests are welcome, and so are reports of which instruments and software versions work.
 
+On Debian 13 and Ubuntu 24.04 all of them install and update with apt from
+[ohlincha.github.io/apt](https://ohlincha.github.io/apt/).
+
 Not affiliated with or endorsed by any instrument manufacturer; product names are used only to state compatibility.
