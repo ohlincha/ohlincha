@@ -18,3 +18,5 @@ in a research lab.
 | [**pyisocalc**](https://github.com/ohlincha/pyisocalc) | Isotopic pattern calculator for mass spectrometry. |
 
 Issues and pull requests are welcome, and so are reports of which instruments and software versions work.
+
+Not affiliated with or endorsed by any instrument manufacturer; product names are used only to state compatibility.
