@@ -38,7 +38,7 @@ written (listed under *Analysis only*), whichever software recorded them.
 
 | Project | What it does |
 |---|---|
-| [**ECCE**](https://github.com/FriendsofECCE/ECCE) | The Extensible Computational Chemistry Environment: build a molecule, set up a calculation (ORCA, Gaussian, NWChem, MOPAC, xTB), run it on your own computer or a cluster, and look at the results. |
+| [**ECCE**](https://github.com/FriendsofECCE/ECCE) | The Extensible Computational Chemistry Environment: build a molecule or a periodic system, set up a calculation (quantum chemistry: ECCE's own ECCE-QM, ORCA, Gaussian, NWChem, MOPAC, xTB; molecular dynamics: NWChem, GROMACS; solids: NWChem, Quantum ESPRESSO, CP2K; GROMACS, Quantum ESPRESSO and CP2K experimental), run it on your own computer or a cluster, and look at the results. |
 
 Issues and pull requests are welcome, and so are reports of which instruments and software versions work.
 
