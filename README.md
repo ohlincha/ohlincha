@@ -34,9 +34,15 @@ written (listed under *Analysis only*), whichever software recorded them.
 | [**LibreMaterials**](https://github.com/ohlincha/librematerials) | One sample, all its measurements in one table (XRD, XPS, EDS, Raman, IR, TGA, cycling), and one composition from all of them. |
 | [**pyisocalc**](https://github.com/ohlincha/pyisocalc) | Isotopic pattern calculator for mass spectrometry. |
 
+### Computational chemistry
+
+| Project | What it does |
+|---|---|
+| [**ECCE**](https://github.com/FriendsofECCE/ECCE) | The Extensible Computational Chemistry Environment: build a molecule, set up a calculation (ORCA, Gaussian, NWChem, MOPAC, xTB), run it on your own computer or a cluster, and look at the results. |
+
 Issues and pull requests are welcome, and so are reports of which instruments and software versions work.
 
 On Debian 13 and Ubuntu 24.04 the programs with an installer install and update with apt from
-[ohlincha.github.io/apt](https://ohlincha.github.io/apt/) (all except pyisocalc, LibreEDS and LibreRED).
+[ohlincha.github.io/apt](https://ohlincha.github.io/apt/) (all except pyisocalc, LibreEDS, LibreRED and ECCE).
 
 Not affiliated with or endorsed by any instrument manufacturer; product names are used only to state compatibility.
